@@ -1,6 +1,6 @@
 # 📘 Créer un livre avec l'IA : De l'idée à la publication
 
-## Guide 
+## Guide...
 
 Ce livre est un guide pratique et complet pour utiliser l'intelligence artificielle dans la création littéraire, de la conception à la publication.
 
